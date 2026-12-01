@@ -1,0 +1,735 @@
+{
+  "schema_version": "1.0.0",
+  "fonte_migracao": "dossie-original.html",
+  "horizonte_monitoramento": [
+    2027,
+    2028
+  ],
+  "classificacao_probabilidade": "não calculada — não há percentual documentado na fonte",
+  "id": "mppe-tecnico-ministerial-administrativa",
+  "nome": "Ministério Público de Pernambuco — Técnico Ministerial",
+  "sigla": "MPPE",
+  "instituicao": "Ministério Público de Pernambuco",
+  "esfera": "estadual",
+  "uf": "PE",
+  "municipio": "Recife",
+  "regiao": "Nordeste",
+  "cargos": [
+    {
+      "nome": "Técnico Ministerial",
+      "area": "Administrativa",
+      "escolaridade": "médio",
+      "requisito_historico": "Ensino médio completo ou equivalente, conforme edital de 2018"
+    }
+  ],
+  "escolaridade": [
+    "médio"
+  ],
+  "vagas": {
+    "quantidade_atual": null,
+    "detalhe": "Lei nº 19.275/2026 criou 25 cargos de Técnico e 10 de Analista no quadro geral; a distribuição para a área administrativa no próximo certame não está confirmada."
+  },
+  "remuneracao": {
+    "vencimento_base": 4715.48,
+    "auxilio_alimentacao": 2296.5,
+    "total_base_alimentacao": 7011.98,
+    "moeda": "BRL",
+    "referencia": "2026",
+    "observacao": "Valores brutos de referência; auxílio não integra vencimento básico."
+  },
+  "beneficios": [
+    {
+      "nome": "Reembolso de assistência à saúde",
+      "valor_maximo": 946.86,
+      "condicao": "Condicionado a faixa remuneratória/etária e despesas elegíveis comprovadas; não é parcela fixa universal."
+    }
+  ],
+  "jornada_horas_semanais": 30,
+  "banca_atual": null,
+  "ultima_banca": "Fundação Carlos Chagas (FCC)",
+  "ultimo_edital": 2018,
+  "prova_anterior": {
+    "data": "2018-12-02",
+    "questoes_objetivas": 50,
+    "redacao": true,
+    "descricao": "50 questões objetivas + redação."
+  },
+  "situacao": {
+    "codigo": "comissao_formada",
+    "rotulo": "Comissão formada",
+    "cor": "verde",
+    "descricao": "A Portaria PGJ nº 2.940/2026 constituiu comissão para o concurso de Técnico e Analista Ministerial."
+  },
+  "previsoes": {
+    "edital": {
+      "data": null,
+      "confianca": "desconhecida"
+    },
+    "inscricoes": {
+      "data": null,
+      "confianca": "desconhecida"
+    },
+    "prova": {
+      "data": null,
+      "confianca": "desconhecida"
+    }
+  },
+  "probabilidade_realizacao": {
+    "valor": null,
+    "metodo": null,
+    "observacao": "Não há percentual sustentado pelos dados do dossiê."
+  },
+  "ultima_movimentacao": "2026-11-30",
+  "atualizado_em": "2026-12-01",
+  "nivel_confianca_geral": "documental — ato de comissão identificado; cronograma não divulgado",
+  "proximo_movimento": "Definição ou contratação da banca, publicação do edital e distribuição das vagas por cargo/área.",
+  "o_que_falta": [
+    "Definição/contratação da banca",
+    "Publicação do edital",
+    "Calendário",
+    "Distribuição de vagas por cargo/área"
+  ],
+  "historico_movimentacoes": [
+    {
+      "data_texto": "25 JUN 2026",
+      "titulo": "Lei nº 19.275/2026",
+      "descricao": "Cria 25 cargos de Técnico e 10 de Analista no quadro legal. Não significa que todos serão ofertados neste edital."
+    },
+    {
+      "data_texto": "31 AGO 2026",
+      "titulo": "Comissão do concurso",
+      "descricao": "Publicação da Portaria PGJ nº 2.940/2026 para provimento de Técnico e Analista Ministerial."
+    },
+    {
+      "data_texto": "30 NOV 2026",
+      "titulo": "Última checagem do Diário consultado",
+      "descricao": "Não foi localizada definição oficial de banca ou cronograma na edição examinada."
+    },
+    {
+      "data_texto": "PRÓXIMAS",
+      "titulo": "Banca → edital → inscrições → prova",
+      "descricao": "Etapas ainda sem confirmação pública identificada."
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "31 AGO",
+      "titulo": "Diário Oficial · Portaria PGJ nº 2.940/2026",
+      "descricao": "Constituição da comissão do concurso de Técnico e Analista Ministerial.",
+      "url": "https://portal.mppe.mp.br/documents/20121/2291579/MPPE%2B31.08.2026%2BEdicao%2B1997.pdf/6710a684-8d0d-d3bc-88ac-43cc16f52d81?download=true&t=1787955884556&version=1.0"
+    },
+    {
+      "rotulo": "2018",
+      "titulo": "Edital nº 01/2018 e retificações",
+      "descricao": "Requisito de escolaridade, conteúdo e regras da seleção anterior.",
+      "url": "https://cao.mppe.mp.br/documents/d/guest/mppe-30-10-2018-1?download=true#page=3"
+    },
+    {
+      "rotulo": "LEI",
+      "titulo": "Legislação estadual · Leis nº 19.255 e 19.275/2026",
+      "descricao": "Reajuste remuneratório e criação de cargos do quadro do MPPE. Pesquise pelo número da lei.",
+      "url": "https://legis.alepe.pe.gov.br/"
+    },
+    {
+      "rotulo": "LEI",
+      "titulo": "Lei nº 12.956/2005",
+      "descricao": "Quadro de pessoal, carreira e jornada do MPPE.",
+      "url": "https://portal.mppe.mp.br/documents/20121/71836/1_Lei_n._12.956.2005.pdf/9c1e768b-73e4-7f4b-cc55-310eeac91989?download=true&t=1675886101346&version=1.2"
+    },
+    {
+      "rotulo": "R$",
+      "titulo": "Portaria PGJ nº 2.305/2026",
+      "descricao": "Auxílio-alimentação de R$ 2.296,50 a partir de julho de 2026.",
+      "url": "https://portal.mppe.mp.br/documents/d/guest/diariooficialmppe-edicao-num1963-2026-07-10-3-?download=true#page=2"
+    },
+    {
+      "rotulo": "SAÚDE",
+      "titulo": "Resolução PGJ nº 13/2026",
+      "descricao": "Regras e faixas de reembolso de assistência à saúde.",
+      "url": "https://portal.mppe.mp.br/documents/d/guest/diariooficialmppe-edicao-num1954-2026-06-19?download=true#page=1"
+    },
+    {
+      "rotulo": "PROVA",
+      "titulo": "Questões da prova FCC 2018",
+      "descricao": "Estatísticas e classificação por matéria de plataforma de questões; não substitui o caderno oficial.",
+      "url": "https://www.qconcursos.com/questoes-de-concursos/provas/fcc-2018-mpe-pe-tecnico-ministerial-administrativa"
+    },
+    {
+      "rotulo": "DOE",
+      "titulo": "Diário Oficial Eletrônico do MPPE",
+      "descricao": "Canal para acompanhar banca, atos, cronograma e publicações do concurso.",
+      "url": "https://portal.mppe.mp.br/pt/diario-oficial"
+    },
+    {
+      "rotulo": "SEDE",
+      "titulo": "Centro Administrativo do MPPE · 17/06/2026",
+      "descricao": "Notícia institucional sobre o edifício administrativo inaugurado em Santo Amaro, Recife.",
+      "url": "https://portal.mppe.mp.br/w/mppe-inaugura-no-bairro-de-santo-amaro-edif%C3%ADcio-que-vai-reunir-setores-essenciais-para-o-funcionamento-da-institui%C3%A7%C3%A3o"
+    },
+    {
+      "rotulo": "FOTO",
+      "titulo": "Imagem institucional da sede do MPPE",
+      "descricao": "Fotografia usada na abertura do dossiê; página institucional de 2025.",
+      "url": "https://portal.mppe.mp.br/w/minist%C3%A9rio-p%C3%BAblico-de-pernambuco-alerta-para-o-tr%C3%A1fico-moderno-de-seres-humanos"
+    }
+  ],
+  "imagens": {
+    "logo": "",
+    "banner": ""
+  },
+  "observacoes": [
+    "O edital de 2018 exigiu ensino médio completo ou equivalente para Técnico Ministerial — Área Administrativa.",
+    "A Lei nº 19.275/2026 criou cargos no quadro legal, mas não define quantos serão ofertados para a área administrativa.",
+    "Não foi identificada data oficial de novo edital, inscrições ou prova até a data-base do dossiê."
+  ],
+  "atribuicoes_resumo": "Rotinas de pessoal, material, arquivo, atendimento, organização de documentos e apoio às unidades administrativas, conforme lotação e atribuições legais.",
+  "programa_estudos": [
+    {
+      "numero": "01",
+      "materia": "Língua Portuguesa",
+      "subtitulo": "Conhecimentos básicos",
+      "categoria": "common",
+      "blocos": [
+        {
+          "tipo": "referencia",
+          "titulo": "Conteúdo de referência — edital de 2018",
+          "rotulo": "EDITAL 2018 / BASE DE REFERÊNCIA",
+          "topicos": [
+            "Ortografia oficial",
+            "Acentuação gráfica",
+            "Homônimos e parônimos",
+            "Flexão nominal e verbal",
+            "Pronomes",
+            "Formas de tratamento",
+            "Colocação pronominal",
+            "Advérbios",
+            "Conjunções coordenativas e subordinativas",
+            "Tempos e modos verbais",
+            "Vozes do verbo",
+            "Concordância nominal e verbal",
+            "Regência nominal e verbal",
+            "Crase",
+            "Pontuação",
+            "Redação e reconhecimento de frases corretas e incorretas",
+            "Interpretação e compreensão de textos"
+          ]
+        },
+        {
+          "tipo": "complemento_sugerido",
+          "titulo": "Complementos recomendados para o pré-edital",
+          "rotulo": "COMPLEMENTO SUGERIDO",
+          "topicos": [
+            "Coesão e coerência",
+            "Reescrita de frases",
+            "Semântica",
+            "Gêneros textuais",
+            "Variação linguística",
+            "Formação de palavras",
+            "Paralelismo"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "02",
+      "materia": "Matemática e Raciocínio Lógico",
+      "subtitulo": "Conhecimentos básicos",
+      "categoria": "common",
+      "blocos": [
+        {
+          "tipo": "referencia",
+          "titulo": "Conteúdo de referência — edital de 2018",
+          "rotulo": "EDITAL 2018 / BASE DE REFERÊNCIA",
+          "topicos": [
+            "Conjuntos numéricos",
+            "Números racionais e reais",
+            "Operações matemáticas",
+            "Frações",
+            "Números decimais",
+            "Razão e proporção",
+            "Divisão proporcional",
+            "Regra de três simples e composta",
+            "Porcentagem",
+            "Juros simples e compostos",
+            "Relações lógicas",
+            "Dedução de informações",
+            "Raciocínio verbal",
+            "Raciocínio matemático",
+            "Raciocínio sequencial",
+            "Orientação espacial e temporal",
+            "Formação de conceitos",
+            "Discriminação de elementos"
+          ]
+        },
+        {
+          "tipo": "complemento_sugerido",
+          "titulo": "Complementos recomendados para o pré-edital",
+          "rotulo": "COMPLEMENTO SUGERIDO",
+          "topicos": [
+            "Proposições",
+            "Conectivos lógicos",
+            "Tabelas-verdade",
+            "Equivalências lógicas",
+            "Negações",
+            "Diagramas lógicos",
+            "Probabilidade",
+            "Análise de gráficos e tabelas",
+            "Média, moda e mediana"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "03",
+      "materia": "Noções de Informática",
+      "subtitulo": "Conhecimentos básicos",
+      "categoria": "basic",
+      "blocos": [
+        {
+          "tipo": "referencia",
+          "titulo": "Conteúdo de referência — edital de 2018",
+          "rotulo": "EDITAL 2018 / BASE DE REFERÊNCIA",
+          "topicos": [
+            "Microsoft Windows",
+            "Microsoft Word",
+            "Microsoft Excel",
+            "Microsoft PowerPoint",
+            "LibreOffice Writer",
+            "LibreOffice Calc",
+            "LibreOffice Impress",
+            "Ferramentas Google",
+            "E-mail",
+            "Agenda",
+            "Documentos",
+            "Planilhas",
+            "Apresentações",
+            "Navegadores de internet",
+            "Google Chrome",
+            "Mozilla Firefox",
+            "Vírus de computadores",
+            "Outros malwares",
+            "Antivírus",
+            "Hardware",
+            "Periféricos",
+            "Equipamentos de projeção",
+            "Software livre"
+          ]
+        },
+        {
+          "tipo": "complemento_sugerido",
+          "titulo": "Complementos recomendados para o pré-edital",
+          "rotulo": "COMPLEMENTO SUGERIDO",
+          "topicos": [
+            "Segurança da informação",
+            "Backup",
+            "Armazenamento em nuvem",
+            "Phishing",
+            "Autenticação",
+            "Navegação segura",
+            "Conceitos básicos de redes"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "04",
+      "materia": "Legislação Aplicada ao MPPE",
+      "subtitulo": "Conhecimentos básicos",
+      "categoria": "basic",
+      "blocos": [
+        {
+          "tipo": "referencia",
+          "titulo": "Legislações de referência do edital anterior",
+          "rotulo": "CONTEÚDO DE REFERÊNCIA",
+          "topicos": [
+            "Lei nº 8.625/1993 — Lei Orgânica Nacional do Ministério Público",
+            "Lei Complementar Estadual nº 12/1994 — Lei Orgânica do MPPE",
+            "Lei nº 12.956/2005 — Estrutura administrativa e carreira do MPPE",
+            "Lei nº 6.123/1968 — Estatuto dos Servidores Públicos Civis de Pernambuco"
+          ]
+        },
+        {
+          "tipo": "complemento_sugerido",
+          "titulo": "Assuntos para consulta",
+          "rotulo": "CONTEÚDO DE REFERÊNCIA",
+          "topicos": [
+            "Organização do Ministério Público",
+            "Princípios institucionais",
+            "Autonomia funcional",
+            "Autonomia administrativa",
+            "Autonomia financeira",
+            "Funções institucionais",
+            "Órgãos de administração",
+            "Órgãos de execução",
+            "Organização do MPPE",
+            "Direitos e deveres dos servidores",
+            "Provimento",
+            "Vacância",
+            "Regime disciplinar",
+            "Estrutura administrativa",
+            "Carreira dos servidores"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "05",
+      "materia": "Noções de Direito Constitucional",
+      "subtitulo": "Conhecimentos específicos",
+      "categoria": "specific",
+      "blocos": [
+        {
+          "tipo": "referencia",
+          "titulo": "Conteúdo de referência do levantamento",
+          "rotulo": "CONTEÚDO DE REFERÊNCIA",
+          "topicos": [
+            "Princípios fundamentais",
+            "Direitos e garantias fundamentais",
+            "Direitos individuais e coletivos",
+            "Direitos sociais",
+            "Nacionalidade",
+            "Direitos políticos",
+            "Organização político-administrativa",
+            "União",
+            "Estados federados",
+            "Municípios",
+            "Administração pública",
+            "Servidores públicos",
+            "Organização do Poder Judiciário",
+            "Supremo Tribunal Federal",
+            "Superior Tribunal de Justiça",
+            "Justiça Eleitoral",
+            "Tribunais e juízes dos estados",
+            "Funções essenciais à Justiça"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "06",
+      "materia": "Noções de Direito Administrativo",
+      "subtitulo": "Conhecimentos específicos",
+      "categoria": "specific",
+      "blocos": [
+        {
+          "tipo": "referencia",
+          "titulo": "Conteúdo de referência do levantamento",
+          "rotulo": "CONTEÚDO DE REFERÊNCIA",
+          "topicos": [
+            "Princípios da Administração Pública",
+            "Administração direta e indireta",
+            "Administração centralizada e descentralizada",
+            "Autarquias",
+            "Fundações",
+            "Empresas públicas",
+            "Sociedades de economia mista",
+            "Órgãos públicos",
+            "Poder normativo",
+            "Poder hierárquico",
+            "Poder disciplinar",
+            "Poder de polícia",
+            "Atos administrativos",
+            "Requisitos dos atos administrativos",
+            "Atributos",
+            "Classificação",
+            "Invalidação",
+            "Discricionariedade",
+            "Vinculação",
+            "Serviços públicos",
+            "Improbidade administrativa",
+            "Licitações",
+            "Contratos administrativos",
+            "Dispensa e inexigibilidade",
+            "Modalidades de licitação",
+            "Procedimentos",
+            "Formalização dos contratos",
+            "Alteração contratual",
+            "Execução e inexecução",
+            "Extinção e rescisão",
+            "Fiscalização",
+            "Sanções administrativas",
+            "Servidores públicos",
+            "Cargo, emprego e função",
+            "Provimento e vacância",
+            "Remoção",
+            "Redistribuição",
+            "Direitos e vantagens",
+            "Processo administrativo",
+            "Direitos e deveres dos administrados",
+            "Controle administrativo",
+            "Controle legislativo",
+            "Controle judicial",
+            "Responsabilidade civil do Estado",
+            "Parcerias com organizações da sociedade civil"
+          ]
+        },
+        {
+          "tipo": "complemento_sugerido",
+          "titulo": "Atualização recomendada",
+          "rotulo": "COMPLEMENTO SUGERIDO",
+          "topicos": [
+            "Priorizar a Lei nº 14.133/2021 para licitações e contratos, verificando a legislação vigente e distinguindo-a das leis antigas citadas no edital de 2018."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "07",
+      "materia": "Noções de Direito Civil",
+      "subtitulo": "Conhecimentos específicos",
+      "categoria": "specific",
+      "blocos": [
+        {
+          "tipo": "referencia",
+          "titulo": "Conteúdo de referência do levantamento",
+          "rotulo": "CONTEÚDO DE REFERÊNCIA",
+          "topicos": [
+            "Pessoas naturais",
+            "Pessoas jurídicas de direito público",
+            "Pessoas jurídicas de direito privado",
+            "Domicílio",
+            "Fatos jurídicos",
+            "Requisitos de validade do negócio jurídico",
+            "Atos jurídicos lícitos",
+            "Atos ilícitos",
+            "Contratos: parte geral",
+            "Compra e venda",
+            "Doação",
+            "Mútuo",
+            "Comodato",
+            "Responsabilidade civil"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "08",
+      "materia": "Noções de Direito Processual Civil",
+      "subtitulo": "Conhecimentos específicos",
+      "categoria": "specific",
+      "blocos": [
+        {
+          "tipo": "referencia",
+          "titulo": "Conteúdo de referência do edital de 2018",
+          "rotulo": "EDITAL 2018 / BASE DE REFERÊNCIA",
+          "topicos": [
+            "Jurisdição",
+            "Ação",
+            "Capacidade processual",
+            "Deveres das partes",
+            "Responsabilidade por dano processual",
+            "Procuradores",
+            "Juiz",
+            "Auxiliares da Justiça",
+            "Escrivão",
+            "Chefe de Secretaria",
+            "Oficial de Justiça",
+            "Ministério Público",
+            "Atos processuais",
+            "Formação do processo",
+            "Suspensão do processo",
+            "Extinção do processo",
+            "Petição inicial",
+            "Contestação",
+            "Reconvenção",
+            "Revelia",
+            "Julgamento conforme o estado do processo",
+            "Provas",
+            "Audiência de conciliação e mediação",
+            "Audiência de instrução e julgamento",
+            "Sentença",
+            "Coisa julgada",
+            "Cumprimento de sentença",
+            "Execução em geral",
+            "Espécies de execução",
+            "Recursos"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "09",
+      "materia": "Noções de Direito Penal",
+      "subtitulo": "Conhecimentos específicos",
+      "categoria": "specific",
+      "blocos": [
+        {
+          "tipo": "referencia",
+          "titulo": "Conteúdo de referência do levantamento",
+          "rotulo": "CONTEÚDO DE REFERÊNCIA",
+          "topicos": [
+            "Princípios do Direito Penal",
+            "Aplicação da lei penal",
+            "Teoria do crime",
+            "Imputabilidade penal",
+            "Concurso de pessoas",
+            "Extinção da punibilidade",
+            "Crimes contra a Administração Pública"
+          ]
+        },
+        {
+          "tipo": "complemento_sugerido",
+          "titulo": "Detalhamento dos assuntos",
+          "rotulo": "CONTEÚDO DE REFERÊNCIA",
+          "topicos": [
+            "Fato típico",
+            "Conduta",
+            "Resultado",
+            "Nexo causal",
+            "Tipicidade",
+            "Dolo",
+            "Culpa",
+            "Crime consumado",
+            "Tentativa",
+            "Desistência voluntária",
+            "Arrependimento eficaz",
+            "Erro de tipo",
+            "Erro de proibição",
+            "Excludentes de ilicitude",
+            "Culpabilidade",
+            "Concurso de pessoas",
+            "Prescrição",
+            "Decadência",
+            "Perempção",
+            "Anistia",
+            "Graça",
+            "Indulto",
+            "Perdão judicial"
+          ]
+        },
+        {
+          "tipo": "complemento_sugerido",
+          "titulo": "Crimes contra a Administração Pública",
+          "rotulo": "CONTEÚDO DE REFERÊNCIA",
+          "topicos": [
+            "Peculato",
+            "Concussão",
+            "Corrupção passiva",
+            "Corrupção ativa",
+            "Prevaricação",
+            "Advocacia administrativa",
+            "Condescendência criminosa",
+            "Violação de sigilo funcional",
+            "Resistência",
+            "Desobediência",
+            "Desacato",
+            "Tráfico de influência"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "10",
+      "materia": "Noções de Direito Processual Penal",
+      "subtitulo": "Conhecimentos específicos",
+      "categoria": "specific",
+      "blocos": [
+        {
+          "tipo": "referencia",
+          "titulo": "Conteúdo de referência do levantamento",
+          "rotulo": "CONTEÚDO DE REFERÊNCIA",
+          "topicos": [
+            "Princípios do Processo Penal",
+            "Inquérito policial",
+            "Ação penal",
+            "Sujeitos da relação processual",
+            "Prisão",
+            "Medidas cautelares",
+            "Liberdade provisória",
+            "Citações",
+            "Intimações"
+          ]
+        },
+        {
+          "tipo": "complemento_sugerido",
+          "titulo": "Detalhamento dos assuntos",
+          "rotulo": "CONTEÚDO DE REFERÊNCIA",
+          "topicos": [
+            "Inquérito policial",
+            "Arquivamento",
+            "Ação penal pública",
+            "Ação penal privada",
+            "Renúncia",
+            "Perdão",
+            "Princípio da indivisibilidade",
+            "Juiz",
+            "Ministério Público",
+            "Acusado",
+            "Defensor",
+            "Assistente de acusação",
+            "Auxiliares da Justiça",
+            "Prisão em flagrante",
+            "Prisão preventiva",
+            "Prisão temporária",
+            "Audiência de custódia",
+            "Medidas cautelares diversas da prisão",
+            "Liberdade provisória",
+            "Habeas corpus",
+            "Citação pessoal",
+            "Citação por edital",
+            "Citação por hora certa",
+            "Intimações"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "11",
+      "materia": "Noções de Administração",
+      "subtitulo": "Conhecimentos específicos",
+      "categoria": "specific",
+      "blocos": [
+        {
+          "tipo": "referencia",
+          "titulo": "Conteúdo de referência do levantamento",
+          "rotulo": "CONTEÚDO DE REFERÊNCIA",
+          "topicos": [
+            "Teorias da Administração",
+            "Abordagem clássica",
+            "Abordagem burocrática",
+            "Abordagem sistêmica",
+            "Evolução da Administração Pública no Brasil",
+            "Reformas administrativas",
+            "Nova Gestão Pública",
+            "Gestão pública e privada",
+            "Excelência nos serviços públicos",
+            "Gestão de pessoas",
+            "Equilíbrio organizacional",
+            "Gestão de desempenho",
+            "Gestão do conhecimento",
+            "Comportamento organizacional",
+            "Clima organizacional",
+            "Cultura organizacional",
+            "Gestão por competências",
+            "Liderança",
+            "Motivação",
+            "Satisfação no trabalho",
+            "Recrutamento",
+            "Seleção",
+            "Análise e descrição de cargos",
+            "Treinamento e desenvolvimento",
+            "Educação corporativa",
+            "Educação a distância",
+            "Qualidade de vida no trabalho",
+            "Planejamento estratégico",
+            "Definição de estratégias"
+          ]
+        },
+        {
+          "tipo": "complemento_sugerido",
+          "titulo": "Complementos recomendados a partir de editais recentes",
+          "rotulo": "COMPLEMENTO SUGERIDO",
+          "topicos": [
+            "Indicadores de desempenho",
+            "Balanced Scorecard",
+            "Gestão de processos",
+            "Gestão de projetos",
+            "Tomada de decisões",
+            "Gestão documental",
+            "Atendimento ao público"
+          ]
+        }
+      ]
+    }
+  ]
+}

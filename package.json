@@ -1,0 +1,11 @@
+{
+  "name": "radar-inteligente-concursos",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test scripts/testar-app.js",
+    "validate": "python scripts/validar-dados.py",
+    "build:index": "python scripts/gerar-indice.py"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "versao": "1.0.0",
+  "atualizado_em": "2026-12-01",
+  "gerado_em": "2026-12-01T20:12:18-03:00",
+  "concursos": [
+    "concursos/alrn.json",
+    "concursos/mppe.json"
+  ],
+  "painel": "painel.json",
+  "schema": "esquema-concurso.schema.json"
+}

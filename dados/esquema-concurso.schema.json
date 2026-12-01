@@ -1,0 +1,596 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:radar-concursos:esquema:1.0.0",
+  "title": "Registro de concurso — Radar Inteligente",
+  "description": "Contrato de dados extensível para um concurso monitorado. Campos não conhecidos podem ser omitidos ou preenchidos com null quando aplicável.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "nome",
+    "sigla"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]+$"
+    },
+    "nome": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sigla": {
+      "type": "string",
+      "minLength": 1
+    },
+    "instituicao": {
+      "type": "string"
+    },
+    "esfera": {
+      "enum": [
+        "municipal",
+        "estadual",
+        "federal",
+        "distrital",
+        "outro"
+      ]
+    },
+    "uf": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[A-Z]{2}$"
+    },
+    "municipio": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "regiao": {
+      "type": "string"
+    },
+    "horizonte_monitoramento": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 2000,
+        "maximum": 2200
+      },
+      "uniqueItems": true
+    },
+    "cargos": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/cargo"
+      }
+    },
+    "escolaridade": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "vagas": {
+      "type": "object",
+      "properties": {
+        "quantidade_atual": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "ultima_oferta": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "ano_ultima_oferta": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1900,
+          "maximum": 2200
+        },
+        "detalhe": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "remuneracao": {
+      "$ref": "#/$defs/remuneracao"
+    },
+    "beneficios": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/beneficio"
+      }
+    },
+    "jornada_horas_semanais": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "exclusiveMinimum": 0
+    },
+    "banca_atual": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ultima_banca": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ultimo_edital": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1900,
+      "maximum": 2200
+    },
+    "prova_anterior": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "$ref": "#/$defs/prova"
+        }
+      ]
+    },
+    "situacao": {
+      "$ref": "#/$defs/situacao"
+    },
+    "previsoes": {
+      "type": "object",
+      "properties": {
+        "edital": {
+          "$ref": "#/$defs/dateConfidence"
+        },
+        "inscricoes": {
+          "$ref": "#/$defs/dateConfidence"
+        },
+        "prova": {
+          "$ref": "#/$defs/dateConfidence"
+        }
+      },
+      "additionalProperties": true
+    },
+    "probabilidade_realizacao": {
+      "$ref": "#/$defs/probabilidade"
+    },
+    "ultima_movimentacao": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "atualizado_em": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "nivel_confianca_geral": {
+      "type": "string"
+    },
+    "proximo_movimento": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "o_que_falta": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "historico_movimentacoes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/movimentacao"
+      }
+    },
+    "fontes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/fonte"
+      }
+    },
+    "noticias": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/noticia"
+      }
+    },
+    "imagens": {
+      "type": "object",
+      "properties": {
+        "logo": {
+          "type": "string",
+          "pattern": "^(https?://[^\\s]+)?$"
+        },
+        "banner": {
+          "type": "string",
+          "pattern": "^(https?://[^\\s]+)?$"
+        }
+      },
+      "additionalProperties": true
+    },
+    "observacoes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "atribuicoes_resumo": {
+      "type": "string"
+    },
+    "programa_estudos": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/materia"
+      }
+    }
+  },
+  "$defs": {
+    "cargo": {
+      "type": "object",
+      "properties": {
+        "nome": {
+          "type": "string"
+        },
+        "area": {
+          "type": "string"
+        },
+        "escolaridade": {
+          "type": "string"
+        },
+        "requisito_historico": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": true
+    },
+    "remuneracao": {
+      "type": "object",
+      "properties": {
+        "vencimento_base": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "auxilio_alimentacao": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "total_base_alimentacao": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "moeda": {
+          "type": "string"
+        },
+        "referencia": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "observacao": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "beneficio": {
+      "type": "object",
+      "properties": {
+        "nome": {
+          "type": "string"
+        },
+        "valor_maximo": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "condicao": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "prova": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "questoes_objetivas": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "redacao": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "descricao": {
+          "type": "string"
+        },
+        "metricas": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "pesos": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "observacao": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "situacao": {
+      "type": "object",
+      "required": [
+        "codigo",
+        "rotulo",
+        "cor"
+      ],
+      "properties": {
+        "codigo": {
+          "type": "string"
+        },
+        "rotulo": {
+          "type": "string"
+        },
+        "cor": {
+          "enum": [
+            "verde",
+            "ciano",
+            "amarelo",
+            "laranja",
+            "vermelho",
+            "cinza"
+          ]
+        },
+        "descricao": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "dateConfidence": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "confianca": {
+          "enum": [
+            "alta",
+            "media",
+            "baixa",
+            "desconhecida"
+          ]
+        }
+      },
+      "additionalProperties": true
+    },
+    "probabilidade": {
+      "type": "object",
+      "properties": {
+        "valor": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "metodo": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "observacao": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "movimentacao": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "data_texto": {
+          "type": "string"
+        },
+        "titulo": {
+          "type": "string"
+        },
+        "descricao": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "fonte": {
+      "type": "object",
+      "required": [
+        "titulo",
+        "descricao",
+        "url"
+      ],
+      "properties": {
+        "rotulo": {
+          "type": "string"
+        },
+        "titulo": {
+          "type": "string"
+        },
+        "descricao": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "tipo": {
+          "type": "string"
+        },
+        "data": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        }
+      },
+      "additionalProperties": true
+    },
+    "noticia": {
+      "type": "object",
+      "properties": {
+        "titulo": {
+          "type": "string"
+        },
+        "resumo": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "data": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "fonte": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "materia": {
+      "type": "object",
+      "required": [
+        "materia",
+        "blocos"
+      ],
+      "properties": {
+        "numero": {
+          "type": "string"
+        },
+        "materia": {
+          "type": "string"
+        },
+        "subtitulo": {
+          "type": "string"
+        },
+        "categoria": {
+          "enum": [
+            "common",
+            "basic",
+            "specific",
+            "skill",
+            "referencia",
+            "outro"
+          ]
+        },
+        "blocos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/bloco"
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "bloco": {
+      "type": "object",
+      "properties": {
+        "tipo": {
+          "enum": [
+            "referencia",
+            "complemento_sugerido",
+            "outro"
+          ]
+        },
+        "titulo": {
+          "type": "string"
+        },
+        "rotulo": {
+          "type": "string"
+        },
+        "topicos": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

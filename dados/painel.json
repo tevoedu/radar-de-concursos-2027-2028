@@ -1,0 +1,230 @@
+{
+  "versao": "1.0",
+  "atualizado_em": "2026-12-01",
+  "comparativo": [
+    {
+      "criterio": "Cargo",
+      "mppe": "Técnico Ministerial Área Administrativa",
+      "alrn": "Técnico Legislativo Apoio Administrativo"
+    },
+    {
+      "criterio": "Escolaridade anterior",
+      "mppe": "Ensino médio completo ou equivalente, conforme edital de 2018",
+      "alrn": "Ensino médio completo, conforme edital de 2022"
+    },
+    {
+      "criterio": "Jornada",
+      "mppe": "30 horas semanais",
+      "alrn": "40 horas semanais"
+    },
+    {
+      "criterio": "Vencimento-base atual de referência",
+      "mppe": "R$ 4.715,48 Classe A · referência 01",
+      "alrn": "R$ 7.819,16 Padrão A01 · tabela 2026"
+    },
+    {
+      "criterio": "Base + alimentação",
+      "mppe": "R$ 7.011,98 R$ 4.715,48 + R$ 2.296,50",
+      "alrn": "R$ 9.619,16 R$ 7.819,16 + R$ 1.800,00"
+    },
+    {
+      "criterio": "Última banca",
+      "mppe": "Fundação Carlos Chagas (FCC)",
+      "alrn": "Instituto AOCP"
+    },
+    {
+      "criterio": "Últimas vagas do cargo",
+      "mppe": "Não foi possível confirmar distribuição de vagas específicas no próximo certame; Lei nº 19.275/2026 criou 25 cargos de Técnico no quadro geral, sem indicar quantos serão da área administrativa.",
+      "alrn": "13 vagas para Apoio Administrativo em 2022; o total atual de cargos vagos não está confirmado em fonte pública consolidada."
+    },
+    {
+      "criterio": "Último edital",
+      "mppe": "2018 · prova em 02/12/2018",
+      "alrn": "2022 · prova em 25/09/2022"
+    },
+    {
+      "criterio": "Prova anterior",
+      "mppe": "50 questões objetivas + redação",
+      "alrn": "60 questões objetivas + redação"
+    },
+    {
+      "criterio": "Situação atual",
+      "mppe": "Comissão formada Banca não definida",
+      "alrn": "Grupo de trabalho Sem comissão organizadora"
+    },
+    {
+      "criterio": "Próximo edital",
+      "mppe": "Sem data oficial; preparação mais avançada",
+      "alrn": "Sem data oficial; depende de estudos e autorização"
+    }
+  ],
+  "contextos": {
+    "inicio": {
+      "titulo": "",
+      "introducao": "",
+      "itens": []
+    },
+    "panorama": {
+      "titulo": "Duas oportunidades em momentos diferentes.",
+      "introducao": "O MPPE já constituiu a comissão do concurso. A ALRN está estudando a atualização do quadro e tem sinal orçamentário em discussão. Nenhum dos dois publicou novo edital.",
+      "itens": [
+        "MPPE · estágio formal Comissão do concurso constituída. A Portaria PGJ nº 2.940/2026 criou a comissão para Técnico e Analista Ministerial. A banca e o cronograma ainda não foram divulgados. Etapa confirmada",
+        "ALRN · estruturação Grupo de trabalho e orçamento em análise. A Assembleia estuda quantitativo, habilitações e atribuições. O PLOA 2027 segue em análise; a menção a uma ação orçamentária não equivale a autorização específica. Preparação institucional",
+        "Estratégia comum Português, matemática e redação. As duas provas anteriores cobraram essas competências. É o núcleo com maior reaproveitamento direto para começar antes dos editais. Base compartilhável"
+      ]
+    },
+    "atribuicoes": {
+      "titulo": "Duas rotinas administrativas em instituições diferentes.",
+      "introducao": "Os dois cargos dão suporte à atividade-fim de órgãos públicos, mas dentro de estruturas e fluxos de trabalho próprios.",
+      "itens": [
+        "MPPE · apoio ministerial Suporte administrativo ao Ministério Público. Rotinas de pessoal, material, arquivo, atendimento, organização de documentos e apoio às unidades administrativas, conforme lotação e atribuições legais. Instituição de Justiça",
+        "ALRN · apoio legislativo Suporte à atividade da Assembleia. Elaboração e organização de documentos, tramitação administrativa, apoio a processos, controle de materiais e patrimônio, atendimento e suporte a setores legislativos. Poder Legislativo",
+        "Ponto em comum Trabalho de apoio e organização. Atividades administrativas, atenção a normas internas, documentos, prazos, atendimento e procedimentos públicos. As atribuições concretas dependem da unidade de exercício. Perfil administrativo"
+      ]
+    },
+    "escolaridade": {
+      "titulo": "O nível médio continua valendo?",
+      "introducao": "Não há mudança consumada para os dois cargos de referência, mas a ALRN está estudando habilitações em uma revisão mais ampla do quadro.",
+      "itens": [
+        "Nível médio no edital anterior MPPE · requisito de referência mantido. O edital de 2018 para Técnico Ministerial — Área Administrativa exigiu ensino médio completo ou equivalente. A Lei nº 19.275/2026 criou cargos no quadro de Técnico, mas não foi localizada alteração que transforme especificamente esta área administrativa em cargo de nível superior. O que observar: a redação da lei e o requisito que vierem no próximo edital, inclusive eventual exigência técnica específica para alguma especialidade.",
+        "Ponto de atenção legislativo ALRN · revisão das habilitações em estudo. O edital de 2022 exigiu ensino médio. A Portaria do Grupo de Trabalho de agosto de 2026, porém, inclui habilitações e atribuições entre os pontos a estudar. Não foi identificada lei aprovada nem proposta específica para elevar Apoio Administrativo a nível superior. O que observar: relatório final do Grupo de Trabalho e eventual alteração da Resolução nº 89/2017 ou da legislação de cargos. Até lá, o requisito anterior continua sendo a referência, não uma garantia do próximo edital."
+      ]
+    },
+    "salarios": {
+      "titulo": "Salários, benefícios e tempo de trabalho.",
+      "introducao": "Compare vencimento-base e auxílio-alimentação separadamente. Reembolsos e adicionais condicionais não entram no total principal.",
+      "itens": [
+        "Pernambuco · MPPE Técnico Ministerial Área Administrativa Vencimento-base inicial R$ 4.715,48 Auxílio-alimentação mensal R$ 2.296,50 Base + alimentação R$ 7.011,98",
+        "Rio Grande do Norte · ALRN Técnico Legislativo Apoio Administrativo Vencimento-base inicial R$ 7.819,16 Auxílio-alimentação mensal R$ 1.800,00 Base + alimentação R$ 9.619,16",
+        "MPPE · saúde Até R$ 946,86* Reembolso condicionado a faixa remuneratória/etária e despesas elegíveis comprovadas, conforme Resolução PGJ nº 13/2026. Não é parcela fixa universal.",
+        "ALRN · saúde Benefício condicionado Auxílio de assistência à saúde sujeito às regras, faixa etária, comprovação de plano e disponibilidade orçamentária. Não foi somado ao total."
+      ]
+    },
+    "provas": {
+      "titulo": "Dois editais, duas bancas, uma etapa discursiva.",
+      "introducao": "As seleções anteriores são a melhor referência disponível — mas o próximo edital pode mudar formato, pesos e conteúdos.",
+      "itens": [
+        "MPPE · 2018 · FCC Técnico Ministerial Administrativa Prova aplicada em 2 de dezembro de 2018. O caderno incluiu conhecimentos básicos, específicos e redação. 50 questões objetivas 14 rótulos de matéria* 1 redação Distribuição identificada no catálogo de questões* Português 10 Constitucional 6 Administrativo 6 Penal 4 Civil / Proc. Civil 4 + 4 RLM / Informática 3 + 3 * Classificação de plataforma de questões, não quadro oficial de pesos do edital. As demais questões foram categorizadas em Processo Penal, Administração, Matemática e legislação.",
+        "ALRN · 2022 · Instituto AOCP Técnico Legislativo Apoio Administrativo Prova objetiva com pesos diferentes por matéria e segunda etapa de redação dissertativa. 60 questões 90 pontos objetivos 100 pontos redação Distribuição oficial da prova objetiva · 90 pontos Português 30 pts Matemática / RLM 30 pts Regimento Interno 12 pts Constituição RN 11 pts História RN 7 pts A redação valia 100 pontos e exigia texto dissertativo de 20 a 30 linhas. A prova objetiva exigia pelo menos 45 pontos para aprovação nessa etapa."
+      ]
+    },
+    "sobreposicao": {
+      "titulo": "Onde os conteúdos realmente se encontram?",
+      "introducao": "A sobreposição é menor do que parece. O ganho está em consolidar bem as disciplinas comuns e separar os blocos legislativos próprios de cada órgão.",
+      "itens": [
+        "Comuns diretamente Português e Matemática/RLM . Aproveite a mesma base teórica e faça questões com o estilo de cada banca quando ela for definida.",
+        "Habilidade comum Redação dissertativa. Os dois últimos concursos tiveram etapa discursiva. Treine estrutura, tese, progressão argumentativa, coesão e revisão.",
+        "Sobreposição parcial Direito Constitucional / Constituição Estadual. Princípios, direitos e organização do Estado podem dialogar; porém, o MPPE parte da Constituição Federal e a ALRN cobra a Constituição potiguar.",
+        "MPPE exclusivo Informática, Legislação do MPPE, Direito Administrativo, Civil, Processual Civil, Penal, Processual Penal e Administração. Constitucional Federal também deve ser tratado no bloco MPPE.",
+        "ALRN exclusivo História do RN, Regimento Interno da Assembleia e Constituição do Estado do RN. São conteúdos regionais e institucionais próprios."
+      ]
+    },
+    "plano": {
+      "titulo": "Uma ordem de estudo para chegar pronto aos dois.",
+      "introducao": "Como o MPPE está formalmente mais adiantado, a preparação antecipada pode dar um pouco mais de espaço às matérias exclusivas dele, sem abandonar as específicas da ALRN.",
+      "itens": [
+        "Planejador semanal Distribua suas horas. Escolha quantas horas consegue estudar por semana. A distribuição abaixo é uma sugestão de pré-edital, ajustável conforme sua rotina e a evolução dos concursos. Horas semanais disponíveis 20 h 10 h 40 h Português · comum 4 h Matemática/RLM · comum 5 h Redação · comum 2 h Específicas MPPE 6 h Específicas ALRN 3 h Regra de ajuste: quando o MPPE publicar banca ou edital, aumente o bloco específico dele. Quando a ALRN concluir o estudo do quadro e publicar autorização/ comissão, aumente gradualmente História, Regimento e Constituição do RN.",
+        "01 Construa primeiro o núcleo comum. É o investimento de maior reaproveitamento imediato, e Português e Matemática tiveram peso alto na seleção anterior da ALRN. Português Matemática e RLM Redação",
+        "02 Avance nas específicas do MPPE. O MPPE já tem comissão formada e programa mais amplo. Alterne as matérias jurídicas e administrativas, mantendo questões e revisão. Direito Administrativo Constitucional Legislação MPPE Informática Civil e Processuais Penal e Administração",
+        "03 Faça manutenção das específicas da ALRN. Estude aos poucos, porque o núcleo é pequeno e pode ser intensificado quando houver autorização e desenho do próximo edital. Regimento Interno Constituição do RN História do RN",
+        "04 Depois, ajuste pela banca e pelo edital. Quando houver banca definida, migre da teoria ampla para questões direcionadas. Atualize legislação, pesos, redação e tópicos que mudarem. Questões FCC / banca nova Questões AOCP / banca nova Simulados separados Revisão de lei seca"
+      ]
+    }
+  },
+  "provas_historicas": [
+    {
+      "titulo": "Técnico Ministerial Administrativa",
+      "resumo": "Prova aplicada em 2 de dezembro de 2018. O caderno incluiu conhecimentos básicos, específicos e redação.",
+      "tag": "MPPE · 2018 · FCC",
+      "metricas": [
+        "50 questões objetivas",
+        "14 rótulos de matéria*",
+        "1 redação"
+      ],
+      "pesos": [
+        "Português 10",
+        "Constitucional 6",
+        "Administrativo 6",
+        "Penal 4",
+        "Civil / Proc. Civil 4 + 4",
+        "RLM / Informática 3 + 3"
+      ],
+      "observacao": "* Classificação de plataforma de questões, não quadro oficial de pesos do edital. As demais questões foram categorizadas em Processo Penal, Administração, Matemática e legislação."
+    },
+    {
+      "titulo": "Técnico Legislativo Apoio Administrativo",
+      "resumo": "Prova objetiva com pesos diferentes por matéria e segunda etapa de redação dissertativa.",
+      "tag": "ALRN · 2022 · Instituto AOCP",
+      "metricas": [
+        "60 questões",
+        "90 pontos objetivos",
+        "100 pontos redação"
+      ],
+      "pesos": [
+        "Português 30 pts",
+        "Matemática / RLM 30 pts",
+        "Regimento Interno 12 pts",
+        "Constituição RN 11 pts",
+        "História RN 7 pts"
+      ],
+      "observacao": "A redação valia 100 pontos e exigia texto dissertativo de 20 a 30 linhas. A prova objetiva exigia pelo menos 45 pontos para aprovação nessa etapa."
+    }
+  ],
+  "etapas_plano_estudo": [
+    {
+      "numero": "01",
+      "titulo": "Construa primeiro o núcleo comum.",
+      "descricao": "É o investimento de maior reaproveitamento imediato, e Português e Matemática tiveram peso alto na seleção anterior da ALRN.",
+      "topicos": [
+        "Português",
+        "Matemática e RLM",
+        "Redação"
+      ]
+    },
+    {
+      "numero": "02",
+      "titulo": "Avance nas específicas do MPPE.",
+      "descricao": "O MPPE já tem comissão formada e programa mais amplo. Alterne as matérias jurídicas e administrativas, mantendo questões e revisão.",
+      "topicos": [
+        "Direito Administrativo",
+        "Constitucional",
+        "Legislação MPPE",
+        "Informática",
+        "Civil e Processuais",
+        "Penal e Administração"
+      ]
+    },
+    {
+      "numero": "03",
+      "titulo": "Faça manutenção das específicas da ALRN.",
+      "descricao": "Estude aos poucos, porque o núcleo é pequeno e pode ser intensificado quando houver autorização e desenho do próximo edital.",
+      "topicos": [
+        "Regimento Interno",
+        "Constituição do RN",
+        "História do RN"
+      ]
+    },
+    {
+      "numero": "04",
+      "titulo": "Depois, ajuste pela banca e pelo edital.",
+      "descricao": "Quando houver banca definida, migre da teoria ampla para questões direcionadas. Atualize legislação, pesos, redação e tópicos que mudarem.",
+      "topicos": [
+        "Questões FCC / banca nova",
+        "Questões AOCP / banca nova",
+        "Simulados separados",
+        "Revisão de lei seca"
+      ]
+    }
+  ],
+  "distribuicao_plano": [
+    "Português · comum 4 h",
+    "Matemática/RLM · comum 5 h",
+    "Redação · comum 2 h",
+    "Específicas MPPE 6 h",
+    "Específicas ALRN 3 h"
+  ],
+  "metodologia_fontes": "Metodologia e limites: este é um material independente, não vinculado ao MPPE ou à ALRN. Os programas foram organizados a partir dos arquivos históricos e dos editais anteriores. Datas previstas são cenários de planejamento, não cronogramas oficiais. O conteúdo foi conferido até 01/12/2026; antes de tomar decisões, consulte os diários oficiais, as leis atualizadas e os próximos editais/retificações.",
+  "nota_remuneracao": "Como ler estes valores: MPPE: R$ 4.715,48 de vencimento-base após reajuste de 2026 e R$ 2.296,50 de alimentação, com efeitos a partir de julho. ALRN: R$ 7.819,16 no padrão inicial A01 após reajuste de 5% em março de 2026 e R$ 1.800 de alimentação, último valor normativo identificado. Os totais são brutos, antes de previdência e IRRF. Não foi incluído auxílio-transporte de R$ 220 no MPPE porque não foi possível confirmar que seja parcela fixa universal. Também não foi calculado salário líquido individual. Na ALRN, o padrão D16 aparece na tabela da carreira em R$ 23.135,94 após os reajustes considerados, mas é topo de referência funcional, não remuneração inicial nem valor garantido em prazo fixo.",
+  "nota_programas": "Legenda: no MPPE, “edital 2018/base de referência” reproduz a organização do arquivo enviado; “complemento sugerido” é uma proposta de pré-edital, não uma exigência confirmada. No ALRN, o conteúdo é uma síntese do Anexo II do edital de 2022. O próximo edital de cada órgão pode atualizar o programa.",
+  "metodologia_radar": "A distância é derivada da próxima data futura cadastrada entre prova, edital e início das inscrições. Sem datas, o marcador permanece na borda. Probabilidade e confiança são independentes e nunca são usadas no raio."
+}

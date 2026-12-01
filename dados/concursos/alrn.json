@@ -1,0 +1,328 @@
+{
+  "schema_version": "1.0.0",
+  "fonte_migracao": "dossie-original.html",
+  "horizonte_monitoramento": [
+    2027,
+    2028
+  ],
+  "classificacao_probabilidade": "não calculada — não há percentual documentado na fonte",
+  "id": "alrn-tecnico-legislativo-apoio-administrativo",
+  "nome": "Assembleia Legislativa do Rio Grande do Norte — Técnico Legislativo",
+  "sigla": "ALRN",
+  "instituicao": "Assembleia Legislativa do Rio Grande do Norte",
+  "esfera": "estadual",
+  "uf": "RN",
+  "municipio": "Natal",
+  "regiao": "Nordeste",
+  "cargos": [
+    {
+      "nome": "Técnico Legislativo",
+      "area": "Apoio Administrativo",
+      "escolaridade": "médio",
+      "requisito_historico": "Ensino médio completo, conforme edital de 2022"
+    }
+  ],
+  "escolaridade": [
+    "médio"
+  ],
+  "vagas": {
+    "quantidade_atual": null,
+    "ultima_oferta": 13,
+    "ano_ultima_oferta": 2022,
+    "detalhe": "13 vagas para Apoio Administrativo em 2022; o total atual de cargos vagos não está confirmado em fonte pública consolidada."
+  },
+  "remuneracao": {
+    "vencimento_base": 7819.16,
+    "auxilio_alimentacao": 1800.0,
+    "total_base_alimentacao": 9619.16,
+    "moeda": "BRL",
+    "referencia": "2026",
+    "observacao": "Valores brutos de referência; padrão inicial A01 e auxílio-alimentação."
+  },
+  "beneficios": [
+    {
+      "nome": "Assistência à saúde",
+      "valor_maximo": null,
+      "condicao": "Sujeito a regras, faixa etária, comprovação de plano e disponibilidade orçamentária."
+    }
+  ],
+  "jornada_horas_semanais": 40,
+  "banca_atual": null,
+  "ultima_banca": "Instituto AOCP",
+  "ultimo_edital": 2022,
+  "prova_anterior": {
+    "data": "2022-09-25",
+    "questoes_objetivas": 60,
+    "redacao": true,
+    "descricao": "60 questões objetivas (90 pontos) + redação (100 pontos)."
+  },
+  "situacao": {
+    "codigo": "grupo_trabalho",
+    "rotulo": "Em estruturação",
+    "cor": "laranja",
+    "descricao": "Grupo de trabalho analisa quantitativo, habilitações e atribuições; não é comissão organizadora de concurso."
+  },
+  "previsoes": {
+    "edital": {
+      "data": null,
+      "confianca": "desconhecida"
+    },
+    "inscricoes": {
+      "data": null,
+      "confianca": "desconhecida"
+    },
+    "prova": {
+      "data": null,
+      "confianca": "desconhecida"
+    }
+  },
+  "probabilidade_realizacao": {
+    "valor": null,
+    "metodo": null,
+    "observacao": "Não há percentual sustentado pelos dados do dossiê."
+  },
+  "ultima_movimentacao": "2026-11-25",
+  "atualizado_em": "2026-12-01",
+  "nivel_confianca_geral": "institucional — grupo de trabalho e atos de gestão identificados; autorização específica não confirmada",
+  "proximo_movimento": "Conclusão dos estudos do grupo de trabalho, definição de cargos e vagas e eventual autorização específica.",
+  "o_que_falta": [
+    "Relatório do grupo de trabalho",
+    "Definição de cargos e vagas",
+    "Autorização específica",
+    "Comissão organizadora",
+    "Banca",
+    "Edital"
+  ],
+  "historico_movimentacoes": [
+    {
+      "data_texto": "26 AGO 2026",
+      "titulo": "Portaria do Grupo de Trabalho",
+      "descricao": "Estudos sobre cargos existentes, ocupados, vagas remanescentes, habilitações e atribuições."
+    },
+    {
+      "data_texto": "17 SET 2026",
+      "titulo": "PLOA 2027 chega à Assembleia",
+      "descricao": "O projeto orçamentário passa a tramitar. Análise especializada identificou ação de concurso para o Legislativo, sem quantificar vagas por cargo."
+    },
+    {
+      "data_texto": "17 NOV 2026",
+      "titulo": "Discussões técnicas do orçamento",
+      "descricao": "A ALRN informou reunião de alinhamento técnico sobre o PLOA 2027. O projeto seguia em análise."
+    },
+    {
+      "data_texto": "25 NOV 2026",
+      "titulo": "Resolução nº 247/2026",
+      "descricao": "Política de Gestão de Pessoas inclui diretrizes de ingresso e provimento por concurso quando cabível."
+    }
+  ],
+  "fontes": [
+    {
+      "rotulo": "AOCP",
+      "titulo": "Arquivo do concurso 2022 · Instituto AOCP",
+      "descricao": "Página da banca organizadora da seleção anterior.",
+      "url": "https://www.institutoaocp.org.br/concurso.jsp?id=421"
+    },
+    {
+      "rotulo": "2022",
+      "titulo": "Edital nº 01/2022",
+      "descricao": "Requisitos, vagas, disciplinas, prova objetiva e redação.",
+      "url": "https://arquivos.qconcursos.com/regulamento/arquivo/67191/al_rn_2022_edital_n_01-edital.pdf"
+    },
+    {
+      "rotulo": "AGO",
+      "titulo": "Portaria do Grupo de Trabalho · 27/08/2026",
+      "descricao": "Estudos para atualização do quantitativo, habilitações e atribuições do quadro efetivo.",
+      "url": "https://dle.al.rn.leg.br/visualizacao/BBDE42A6-7293-418B-BD4B-3A4BD0DA8DCC-N"
+    },
+    {
+      "rotulo": "PLOA",
+      "titulo": "PLOA 2027 · atualização oficial de 17/11/2026",
+      "descricao": "O projeto estava em análise técnica; não representa autorização específica de concurso.",
+      "url": "https://www.al.rn.leg.br/noticia/33908/alrn-e-governo-avancam-em-alinhamento-tecnico-sobre-o-orcamento-de-2027"
+    },
+    {
+      "rotulo": "PLOA",
+      "titulo": "Leitura do PLOA 2027 por veículo especializado",
+      "descricao": "Identifica ação de concurso para o Poder Legislativo, sem definir vagas por cargo.",
+      "url": "https://concursos.estrategia.com/portal/concursos-rn-orcamento-2027/"
+    },
+    {
+      "rotulo": "NOV",
+      "titulo": "Resolução nº 247/2026 · 25/11/2026",
+      "descricao": "Política de Gestão de Pessoas da Assembleia.",
+      "url": "https://dle.al.rn.leg.br/visualizacao/B421AFFC-0317-4324-B5AD-374A7D1A9D11-N"
+    },
+    {
+      "rotulo": "LEI",
+      "titulo": "Lei nº 12.648/2026",
+      "descricao": "Reajuste de 5% com efeitos financeiros desde março de 2026.",
+      "url": "https://www.al.rn.leg.br/storage/legislacao/2026/kgn4oodwxb3jpdxtf58edwk5sim10a.pdf"
+    },
+    {
+      "rotulo": "CARREIRA",
+      "titulo": "Resolução nº 185/2025",
+      "descricao": "Carreira, progressão e adicional de qualificação.",
+      "url": "https://www.al.rn.leg.br/storage/legislacao/2025/83fs88vhr8z6d4e8kdijlm8hixzah9.pdf"
+    },
+    {
+      "rotulo": "AUX.",
+      "titulo": "Resolução nº 29/2023",
+      "descricao": "Referência normativa para o auxílio-alimentação de R$ 1.800.",
+      "url": "https://transparencia.al.rn.leg.br/assets/documentos/docs/Resolu%C3%A7%C3%A3o%20029-2023%20-%20Altera%20o%20Aux%C3%ADlio%20Alimenta%C3%A7%C3%A3o%20ALRN.pdf"
+    }
+  ],
+  "imagens": {
+    "logo": "",
+    "banner": ""
+  },
+  "observacoes": [
+    "O edital de 2022 exigiu ensino médio para Apoio Administrativo.",
+    "A Portaria do Grupo de Trabalho de agosto de 2026 incluiu habilitações e atribuições entre os pontos de estudo.",
+    "Não foi identificada lei aprovada ou proposta específica para elevar Apoio Administrativo a nível superior.",
+    "A menção a ação orçamentária no PLOA 2027 não equivale a autorização específica de concurso."
+  ],
+  "atribuicoes_resumo": "Elaboração e organização de documentos, tramitação administrativa, apoio a processos, controle de materiais e patrimônio, atendimento e suporte a setores legislativos.",
+  "programa_estudos": [
+    {
+      "numero": "01",
+      "materia": "Língua Portuguesa",
+      "subtitulo": "30 pontos · 15 questões · peso 2",
+      "categoria": "common",
+      "blocos": [
+        {
+          "tipo": "referencia",
+          "titulo": "Conteúdo de referência — edital de 2022",
+          "rotulo": "BASE HISTÓRICA",
+          "topicos": [
+            "Interpretação e compreensão de textos",
+            "Tipologia e gêneros textuais",
+            "Figuras de linguagem e significação das palavras",
+            "Ortografia, acentuação e crase",
+            "Classes de palavras e funções de QUE e SE",
+            "Coesão, coerência e referenciação",
+            "Tempos e modos verbais",
+            "Sintaxe da oração e do período",
+            "Coordenação e subordinação",
+            "Concordância e regência verbal e nominal",
+            "Colocação pronominal",
+            "Pontuação e variação linguística",
+            "Redação oficial"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "02",
+      "materia": "Matemática e Raciocínio Lógico",
+      "subtitulo": "30 pontos · 15 questões · peso 2",
+      "categoria": "common",
+      "blocos": [
+        {
+          "tipo": "referencia",
+          "titulo": "Conteúdo de referência — edital de 2022",
+          "rotulo": "BASE HISTÓRICA",
+          "topicos": [
+            "Números inteiros, racionais e reais",
+            "Operações, potenciação, frações e decimais",
+            "Múltiplos e divisores",
+            "Razão, proporção e divisão proporcional",
+            "Regra de três simples e composta",
+            "Porcentagem",
+            "Probabilidade e estatística",
+            "Média, mediana e moda",
+            "Raciocínio verbal, matemático e sequencial",
+            "Relações lógicas, dedução e formação de conceitos",
+            "Raciocínio espacial e temporal"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "03",
+      "materia": "Redação dissertativa",
+      "subtitulo": "2ª etapa · 100 pontos",
+      "categoria": "skill",
+      "blocos": [
+        {
+          "tipo": "referencia",
+          "titulo": "Conteúdo de referência — edital de 2022",
+          "rotulo": "BASE HISTÓRICA",
+          "topicos": [
+            "Texto dissertativo a partir de tema e textos motivadores",
+            "Mínimo de 20 e máximo de 30 linhas",
+            "Tese, introdução, desenvolvimento e conclusão",
+            "Argumentação, coesão, coerência e progressão temática",
+            "Treino cronometrado e revisão gramatical"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "04",
+      "materia": "Regimento Interno da ALRN",
+      "subtitulo": "12 pontos · 12 questões",
+      "categoria": "specific",
+      "blocos": [
+        {
+          "tipo": "referencia",
+          "titulo": "Conteúdo de referência — edital de 2022",
+          "rotulo": "BASE HISTÓRICA",
+          "topicos": [
+            "Resolução nº 31/2021 e alterações",
+            "Organização e funcionamento da Assembleia",
+            "Mesa Diretora e atribuições dos membros",
+            "Deputados: direitos, deveres e impedimentos",
+            "Comissões permanentes, temporárias e CPIs",
+            "Sessões plenárias, discussão e votação",
+            "Proposições, emendas, requerimentos e recursos",
+            "Processo legislativo e tramitação"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "05",
+      "materia": "Constituição do Estado do RN",
+      "subtitulo": "11 pontos · 11 questões",
+      "categoria": "specific",
+      "blocos": [
+        {
+          "tipo": "referencia",
+          "titulo": "Conteúdo de referência — edital de 2022",
+          "rotulo": "BASE HISTÓRICA",
+          "topicos": [
+            "Princípios fundamentais e direitos e garantias",
+            "Organização político-administrativa do Estado",
+            "Competências estaduais",
+            "Organização dos Poderes",
+            "Poder Legislativo e processo legislativo estadual",
+            "Fiscalização contábil, financeira e orçamentária",
+            "Tributação, orçamento, ordem econômica e ordem social"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": "06",
+      "materia": "História do Rio Grande do Norte",
+      "subtitulo": "7 pontos · 7 questões",
+      "categoria": "specific",
+      "blocos": [
+        {
+          "tipo": "referencia",
+          "titulo": "Conteúdo de referência — edital de 2022",
+          "rotulo": "BASE HISTÓRICA",
+          "topicos": [
+            "Conquista portuguesa, resistência indígena e fundação de Natal",
+            "Presença francesa e ocupação holandesa",
+            "Massacres de Cunhaú e Uruaçu",
+            "Abolição da escravidão e cangaço",
+            "Segunda Guerra Mundial e presença norte-americana",
+            "Governos estaduais e transformações políticas",
+            "Economia potiguar: agropecuária, pesca, fruticultura, sal, mineração, petróleo e turismo"
+          ]
+        }
+      ]
+    }
+  ]
+}

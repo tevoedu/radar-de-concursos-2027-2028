@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0.0",
+  "id": "orgao-cargo-uf",
+  "nome": "Nome do órgão — cargo",
+  "sigla": "SIGLA",
+  "instituicao": "Nome oficial da instituição",
+  "esfera": "estadual",
+  "uf": "CE",
+  "municipio": null,
+  "regiao": "Nordeste",
+  "horizonte_monitoramento": [
+    2027,
+    2028
+  ],
+  "cargos": [
+    {
+      "nome": "Cargo",
+      "area": "Área",
+      "escolaridade": "médio",
+      "requisito_historico": null
+    }
+  ],
+  "escolaridade": [
+    "médio"
+  ],
+  "vagas": {
+    "quantidade_atual": null,
+    "detalhe": "Não informado"
+  },
+  "remuneracao": {
+    "vencimento_base": null,
+    "auxilio_alimentacao": null,
+    "total_base_alimentacao": null,
+    "moeda": "BRL",
+    "referencia": null
+  },
+  "jornada_horas_semanais": null,
+  "banca_atual": null,
+  "ultima_banca": null,
+  "ultimo_edital": null,
+  "prova_anterior": null,
+  "situacao": {
+    "codigo": "acompanhamento",
+    "rotulo": "Em acompanhamento",
+    "cor": "ciano",
+    "descricao": "Descrever somente o estágio documentado."
+  },
+  "previsoes": {
+    "edital": {
+      "data": null,
+      "confianca": "desconhecida"
+    },
+    "inscricoes": {
+      "data": null,
+      "confianca": "desconhecida"
+    },
+    "prova": {
+      "data": null,
+      "confianca": "desconhecida"
+    }
+  },
+  "probabilidade_realizacao": {
+    "valor": null,
+    "metodo": null,
+    "observacao": "Não informar percentual sem método e fonte."
+  },
+  "ultima_movimentacao": null,
+  "atualizado_em": "2026-12-01",
+  "nivel_confianca_geral": "desconhecido",
+  "proximo_movimento": null,
+  "historico_movimentacoes": [],
+  "fontes": [],
+  "imagens": {
+    "logo": "",
+    "banner": ""
+  },
+  "observacoes": [],
+  "programa_estudos": [],
+  "noticias": []
+}
